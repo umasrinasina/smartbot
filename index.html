@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SMARTBOT – Student Support Chatbot</title>
+
+  <!-- Dialogflow Messenger Script -->
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4ff;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h2 {
+      color: #0d47a1;
+    }
+
+    p {
+      font-size: 16px;
+      color: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>🤖 SMARTBOT – Student Support Chatbot</h2>
+  <p>Ask SMARTBOT about admissions, courses, fees, and college information 👇</p>
+
+  <!-- Chatbot Widget -->
+  <df-messenger
+    intent="WELCOME"
+    chat-title="SMARTBOT"
+    agent-id="58904eaf-e66c-4224-9b9c-84eeb7026972"
+    language-code="en">
+  </df-messenger>
+
+</body>
+</html>
